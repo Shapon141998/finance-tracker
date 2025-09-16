@@ -1,0 +1,9 @@
+finance-tracker/
+│── README.md
+│── requirements.txt
+│── main.py
+│── tracker.py
+│── api_handler.py
+│── gui.py
+│── data/
+│   └── transactions.json
